@@ -21,6 +21,7 @@ fun main(){
     var finish = true
     while (finish){
         println("1) Создать направление")
+
         val directionStarsCity = Direction().startCity
         val directionEndCity = Direction().endCity
         println("Маршрут поезда $directionStarsCity - $directionEndCity")
